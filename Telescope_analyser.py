@@ -12,5 +12,5 @@ Theta_Arcsec = Theta_Rad.to(u.arcsec)
 
 SNR = S.value / np.sqrt(S.value + B.value + R.value**2)
 
-print(f"The angular resolution of your telescope is:{Theta_Arcsec: .4f} arcsec")
+print(f"The angular resolution of your telescope is:{Theta_Arcsec: .4f} ")
 print(f"The signal to noise ratio(SNR) of detected star on sensor is:{SNR: .2f}")
